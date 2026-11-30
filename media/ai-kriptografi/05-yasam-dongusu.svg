@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" width="780" height="330" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#3f8f5a"/><stop offset="1" stop-color="#3f8f5a" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="780" height="330" fill="#ffffff"/>
+  <text x="24" y="32" font-size="17" font-weight="bold" fill="#203040">Yazılımın ömrü ile güvenlik varsayımının ömrü aynı değil</text>
+  <g font-size="11.5" fill="#5d6f7f" text-anchor="middle">
+    <line x1="230" y1="268" x2="750" y2="268" stroke="#8796a3"/>
+    <text x="230" y="286">2026</text><line x1="230" y1="264" x2="230" y2="272" stroke="#8796a3"/>
+    <text x="360" y="286">2031</text><line x1="360" y1="264" x2="360" y2="272" stroke="#8796a3"/>
+    <text x="490" y="286">2036</text><line x1="490" y1="264" x2="490" y2="272" stroke="#8796a3"/>
+    <text x="620" y="286">2041</text><line x1="620" y1="264" x2="620" y2="272" stroke="#8796a3"/>
+    <text x="750" y="286">2046</text><line x1="750" y1="264" x2="750" y2="272" stroke="#8796a3"/>
+  </g>
+  <g font-size="13" fill="#203040">
+    <text x="24" y="80">Endüstriyel cihaz</text><text x="24" y="96" font-size="11" fill="#5d6f7f">sahada ~20 yıl</text>
+    <rect x="230" y="68" width="520" height="26" rx="5" fill="#4f78a8"/>
+    <text x="24" y="132">Bankacılık uygulaması</text><text x="24" y="148" font-size="11" fill="#5d6f7f">~12 yıl</text>
+    <rect x="230" y="120" width="312" height="26" rx="5" fill="#7d9cc2"/>
+    <text x="24" y="184">Web uygulaması</text><text x="24" y="200" font-size="11" fill="#5d6f7f">~5 yıl</text>
+    <rect x="230" y="172" width="130" height="26" rx="5" fill="#a9c0dc"/>
+    <text x="24" y="236">Seçilen algoritmanın</text><text x="24" y="252" font-size="11" fill="#5d6f7f">güvenli kabul edildiği süre</text>
+    <rect x="230" y="224" width="520" height="26" rx="5" fill="url(#fade)"/>
+    <text x="640" y="243" font-size="22" font-weight="bold" fill="#5d6f7f">?</text>
+  </g>
+  <line x1="420" y1="50" x2="420" y2="258" stroke="#c0604d" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="428" y="58" font-size="12" fill="#a3402d" font-weight="bold">Varsayım geçerliliğini kaybederse?</text>
+  <text x="24" y="314" font-size="11.5" fill="#5d6f7f">Varsayımsal örnek. Kırmızı çizginin yeri bilinmiyor; önemli olan sistemin o noktadan sonra ne kadar hızlı dönüştürülebileceği.</text>
+</svg>

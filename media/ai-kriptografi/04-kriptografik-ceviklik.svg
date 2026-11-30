@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 440" width="780" height="440" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#657888"/></marker>
+  </defs>
+  <rect width="780" height="440" fill="#ffffff"/>
+  <text x="24" y="32" font-size="17" font-weight="bold" fill="#203040">Kriptografik çeviklik için mimari</text>
+  <g font-size="13" fill="#203040" text-anchor="middle">
+    <rect x="200" y="54" width="300" height="50" rx="8" fill="#f2f5f7" stroke="#8796a3"/>
+    <text x="350" y="76" font-weight="bold">Uygulama kodu</text>
+    <text x="350" y="93" font-size="11.5" fill="#4a5d6e">sign(), encrypt(), verify(): algoritma adı yok</text>
+    <line x1="350" y1="104" x2="350" y2="138" stroke="#657888" stroke-width="1.5" marker-end="url(#a)"/>
+    <rect x="200" y="140" width="300" height="60" rx="8" fill="#e6eef7" stroke="#4f78a8" stroke-width="1.5"/>
+    <text x="350" y="164" font-weight="bold">Kriptografi soyutlama katmanı</text>
+    <text x="350" y="182" font-size="11.5" fill="#4a5d6e">politikaya göre algoritma ve anahtar seçimi</text>
+    <line x1="270" y1="200" x2="130" y2="248" stroke="#657888" stroke-width="1.5" marker-end="url(#a)"/>
+    <line x1="320" y1="200" x2="290" y2="248" stroke="#657888" stroke-width="1.5" marker-end="url(#a)"/>
+    <line x1="380" y1="200" x2="450" y2="248" stroke="#657888" stroke-width="1.5" marker-end="url(#a)"/>
+    <line x1="430" y1="200" x2="600" y2="248" stroke="#657888" stroke-width="1.5" marker-end="url(#a)"/>
+    <rect x="50" y="250" width="150" height="54" rx="8" fill="#eceff2" stroke="#a9b4bf" stroke-dasharray="5 4"/>
+    <text x="125" y="273" fill="#7a8794">RSA-2048</text>
+    <text x="125" y="290" font-size="11" fill="#7a8794">kullanımdan kalkıyor</text>
+    <rect x="215" y="250" width="150" height="54" rx="8" fill="#f2f5f7" stroke="#8796a3"/>
+    <text x="290" y="273">ECDSA P-256</text>
+    <text x="290" y="290" font-size="11" fill="#4a5d6e">mevcut</text>
+    <rect x="380" y="250" width="150" height="54" rx="8" fill="#e3f1e7" stroke="#3f8f5a"/>
+    <text x="455" y="273">ML-DSA-65</text>
+    <text x="455" y="290" font-size="11" fill="#2f6f45">post-kuantum imza</text>
+    <rect x="545" y="250" width="170" height="54" rx="8" fill="#e3f1e7" stroke="#3f8f5a"/>
+    <text x="630" y="273">X25519 + ML-KEM-768</text>
+    <text x="630" y="290" font-size="11" fill="#2f6f45">hibrit anahtar değişimi</text>
+  </g>
+  <g font-size="12" fill="#203040">
+    <rect x="560" y="54" width="200" height="40" rx="8" fill="#fdf3e6" stroke="#d39a4a"/>
+    <text x="574" y="79">CBOM: nerede, ne kullanılıyor?</text>
+    <rect x="560" y="104" width="200" height="40" rx="8" fill="#fdf3e6" stroke="#d39a4a"/>
+    <text x="574" y="129">Politika: izin verilen algoritmalar</text>
+    <rect x="560" y="154" width="200" height="40" rx="8" fill="#fdf3e6" stroke="#d39a4a"/>
+    <text x="574" y="179">Anahtar ve sertifika rotasyonu</text>
+    <line x1="560" y1="74" x2="502" y2="152" stroke="#d39a4a" stroke-dasharray="4 3"/>
+    <line x1="560" y1="124" x2="502" y2="166" stroke="#d39a4a" stroke-dasharray="4 3"/>
+    <line x1="560" y1="174" x2="502" y2="180" stroke="#d39a4a" stroke-dasharray="4 3"/>
+  </g>
+  <g font-size="12" fill="#203040" text-anchor="middle">
+    <text x="24" y="346" text-anchor="start" font-size="13" font-weight="bold">Geçiş döngüsü</text>
+    <rect x="24" y="360" width="130" height="44" rx="22" fill="#f2f5f7" stroke="#8796a3"/><text x="89" y="386">Envanter (CBOM)</text>
+    <rect x="178" y="360" width="130" height="44" rx="22" fill="#f2f5f7" stroke="#8796a3"/><text x="243" y="386">Risk değerlendirme</text>
+    <rect x="332" y="360" width="130" height="44" rx="22" fill="#f2f5f7" stroke="#8796a3"/><text x="397" y="386">Geçiş planı ve test</text>
+    <rect x="486" y="360" width="130" height="44" rx="22" fill="#f2f5f7" stroke="#8796a3"/><text x="551" y="386">Kademeli dağıtım</text>
+    <rect x="640" y="360" width="120" height="44" rx="22" fill="#e3f1e7" stroke="#3f8f5a"/><text x="700" y="379">Eskisi gerçekten</text><text x="700" y="395">kapatıldı mı?</text>
+    <g stroke="#657888" stroke-width="1.5" marker-end="url(#a)">
+      <line x1="154" y1="382" x2="176" y2="382"/><line x1="308" y1="382" x2="330" y2="382"/>
+      <line x1="462" y1="382" x2="484" y2="382"/><line x1="616" y1="382" x2="638" y2="382"/>
+    </g>
+    <path d="M700 404 v24 h-611 v-20" fill="none" stroke="#657888" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a)"/>
+  </g>
+</svg>

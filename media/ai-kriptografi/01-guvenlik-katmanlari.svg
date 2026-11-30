@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="760" height="420" fill="#ffffff"/>
+  <text x="30" y="34" font-size="17" font-weight="bold" fill="#203040">Bir sistemin güvenliği hangi katmanlara dayanıyor?</text>
+  <g font-size="13" fill="#203040">
+    <rect x="30" y="56" width="440" height="56" rx="8" fill="#f2f5f7" stroke="#8796a3"/>
+    <text x="48" y="80" font-weight="bold">Uygulama</text>
+    <text x="48" y="99" fill="#4a5d6e">Bankacılık, e-ticaret, IoT, üretim sistemleri</text>
+    <rect x="30" y="122" width="440" height="56" rx="8" fill="#f2f5f7" stroke="#8796a3"/>
+    <text x="48" y="146" font-weight="bold">Protokol</text>
+    <text x="48" y="165" fill="#4a5d6e">TLS, SSH, VPN, firmware imzalama</text>
+    <rect x="30" y="188" width="440" height="56" rx="8" fill="#f2f5f7" stroke="#8796a3"/>
+    <text x="48" y="212" font-weight="bold">Kütüphane ve implementasyon</text>
+    <text x="48" y="231" fill="#4a5d6e">OpenSSL, BoringSSL, HSM ve cihaz firmware'i</text>
+    <rect x="30" y="254" width="440" height="56" rx="8" fill="#fdf3e6" stroke="#d39a4a"/>
+    <text x="48" y="278" font-weight="bold">Kriptografik algoritma</text>
+    <text x="48" y="297" fill="#4a5d6e">RSA, ECDSA, AES, ML-KEM, ML-DSA</text>
+    <rect x="30" y="320" width="440" height="56" rx="8" fill="#fbe7e3" stroke="#c0604d"/>
+    <text x="48" y="344" font-weight="bold">Matematiksel zorluk varsayımı</text>
+    <text x="48" y="363" fill="#4a5d6e">Çarpanlara ayırma, ayrık logaritma, kafes problemleri</text>
+  </g>
+  <path d="M490 60 h12 v182 h-12" fill="none" stroke="#3f8f5a" stroke-width="2"/>
+  <text x="514" y="138" font-size="13" font-weight="bold" fill="#2f6f45">Hata bulunursa</text>
+  <text x="514" y="157" font-size="13" fill="#203040">Kod düzeltilir, test edilir,</text>
+  <text x="514" y="175" font-size="13" fill="#203040">yeni sürüm yayımlanır.</text>
+  <path d="M490 258 h12 v114 h-12" fill="none" stroke="#c0604d" stroke-width="2"/>
+  <text x="514" y="300" font-size="13" font-weight="bold" fill="#a3402d">Varsayım geçersizleşirse</text>
+  <text x="514" y="319" font-size="13" fill="#203040">Yama yetmez: algoritma, anahtar,</text>
+  <text x="514" y="337" font-size="13" fill="#203040">sertifika ve veri geçişi gerekir.</text>
+  <text x="30" y="404" font-size="12" fill="#5d6f7f">Üst katmanlar ne kadar doğru geliştirilmiş olursa olsun, en alttaki varsayıma bağımlı kalır.</text>
+</svg>
