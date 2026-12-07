@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="Helvetica, Arial, sans-serif">
+  <rect width="760" height="430" fill="#ffffff"/>
+  <defs>
+    <marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3f8f5a"/>
+    </marker>
+  </defs>
+  <text x="30" y="34" font-size="17" font-weight="bold" fill="#203040">Karar odaklı bağlam döngüsü</text>
+  <g font-size="13" fill="#203040">
+    <rect x="270" y="56" width="220" height="62" rx="8" fill="#eaf3ec" stroke="#3f8f5a"/>
+    <text x="380" y="82" font-weight="bold" text-anchor="middle">1. Bir karar seç</text>
+    <text x="380" y="101" fill="#4a5d6e" text-anchor="middle">Fiyatlama, planlama, satın alma</text>
+    <rect x="510" y="150" width="220" height="62" rx="8" fill="#f2f5f7" stroke="#8796a3"/>
+    <text x="620" y="176" font-weight="bold" text-anchor="middle">2. Bilgiyi çıkar</text>
+    <text x="620" y="195" fill="#4a5d6e" text-anchor="middle">AI destekli: kayıtlar, Excel, uzmanlar</text>
+    <rect x="510" y="270" width="220" height="62" rx="8" fill="#fdf3e6" stroke="#d39a4a"/>
+    <text x="620" y="296" font-weight="bold" text-anchor="middle">3. Bağlamı modelle</text>
+    <text x="620" y="315" fill="#4a5d6e" text-anchor="middle">Ontoloji, açık standartlar</text>
+    <rect x="270" y="350" width="220" height="62" rx="8" fill="#f2f5f7" stroke="#8796a3"/>
+    <text x="380" y="376" font-weight="bold" text-anchor="middle">4. Ajanı çalıştır</text>
+    <text x="380" y="395" fill="#4a5d6e" text-anchor="middle">Guardrail'ler ve insan onayı ile</text>
+    <rect x="30" y="270" width="220" height="62" rx="8" fill="#fbe7e3" stroke="#c0604d"/>
+    <text x="140" y="296" font-weight="bold" text-anchor="middle">5. İş sonucuyla ölç</text>
+    <text x="140" y="315" fill="#4a5d6e" text-anchor="middle">Hata varsa eksik olan bağlamdır</text>
+    <rect x="30" y="150" width="220" height="62" rx="8" fill="#eaf3ec" stroke="#3f8f5a"/>
+    <text x="140" y="176" font-weight="bold" text-anchor="middle">6. Yeniden kullan</text>
+    <text x="140" y="195" fill="#4a5d6e" text-anchor="middle">Yeni alan, mevcut bağlam üstüne</text>
+  </g>
+  <g stroke="#3f8f5a" stroke-width="2" fill="none" marker-end="url(#ok)">
+    <path d="M490 88 Q600 100 615 146"/>
+    <path d="M620 212 L620 266"/>
+    <path d="M615 332 Q600 378 494 381"/>
+    <path d="M266 381 Q160 378 145 336"/>
+    <path d="M140 270 L140 216"/>
+    <path d="M145 150 Q160 100 266 88"/>
+  </g>
+  <text x="380" y="222" font-size="13" fill="#5d6f7f" text-anchor="middle">Her tur, bir sonraki kararı</text>
+  <text x="380" y="240" font-size="13" fill="#5d6f7f" text-anchor="middle">daha hızlı ve ucuz hale getirir.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="760" height="420" fill="#ffffff"/>
+  <text x="30" y="34" font-size="17" font-weight="bold" fill="#203040">Kurumsal bağlam nereden sızıyor?</text>
+  <g stroke="#c0604d" stroke-width="2" fill="none">
+    <path d="M325 172 L250 120"/>
+    <path d="M435 172 L510 120"/>
+    <path d="M302 222 L220 222"/>
+    <path d="M458 222 L540 222"/>
+    <path d="M380 293 L380 330"/>
+  </g>
+  <circle cx="380" cy="215" r="78" fill="#fdf3e6" stroke="#d39a4a" stroke-width="2"/>
+  <text x="380" y="210" font-size="15" font-weight="bold" fill="#203040" text-anchor="middle">Kurumsal</text>
+  <text x="380" y="230" font-size="15" font-weight="bold" fill="#203040" text-anchor="middle">bağlam</text>
+  <g font-size="13" fill="#203040">
+    <rect x="30" y="62" width="230" height="58" rx="8" fill="#fbe7e3" stroke="#c0604d"/>
+    <text x="46" y="86" font-weight="bold">SaaS araçlarına gömülü</text>
+    <text x="46" y="105" fill="#4a5d6e">Talimatlar, iş akışları, bilgi tabanı</text>
+    <rect x="500" y="62" width="230" height="58" rx="8" fill="#fbe7e3" stroke="#c0604d"/>
+    <text x="516" y="86" font-weight="bold">Kara kutu platformlar</text>
+    <text x="516" y="105" fill="#4a5d6e">Ontoloji platforma bağımlı kalır</text>
+    <rect x="30" y="194" width="190" height="58" rx="8" fill="#fbe7e3" stroke="#c0604d"/>
+    <text x="46" y="218" font-weight="bold">Dağınık AI çözümleri</text>
+    <text x="46" y="237" fill="#4a5d6e">Her birimde ayrı bir çözüm</text>
+    <rect x="540" y="194" width="190" height="58" rx="8" fill="#fbe7e3" stroke="#c0604d"/>
+    <text x="556" y="218" font-weight="bold">Gölge sistemler</text>
+    <text x="556" y="237" fill="#4a5d6e">Kişisel hesaplar ve notlar</text>
+    <rect x="265" y="330" width="230" height="58" rx="8" fill="#fbe7e3" stroke="#c0604d"/>
+    <text x="281" y="354" font-weight="bold">Emekli olan uzmanlar</text>
+    <text x="281" y="373" fill="#4a5d6e">Kayda geçmemiş örtük bilgi</text>
+  </g>
+  <text x="30" y="410" font-size="12" fill="#5d6f7f">Sızıntıların çoğu bilinçli bir karar değil; tek başına makul görünen küçük adımların toplamı.</text>
+</svg>

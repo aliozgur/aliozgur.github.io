@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="Helvetica, Arial, sans-serif">
+  <rect width="760" height="430" fill="#ffffff"/>
+  <text x="30" y="34" font-size="17" font-weight="bold" fill="#203040">Neyi sahiplenmeli, neyi kiralamalı?</text>
+  <g font-size="13" fill="#203040">
+    <rect x="30" y="56" width="460" height="56" rx="8" fill="#f2f5f7" stroke="#8796a3"/>
+    <text x="48" y="80" font-weight="bold">Arayüzler ve uygulamalar</text>
+    <text x="48" y="99" fill="#4a5d6e">Kokpitler, sohbet arayüzleri, SaaS araçları</text>
+    <rect x="30" y="122" width="460" height="56" rx="8" fill="#f2f5f7" stroke="#8796a3"/>
+    <text x="48" y="146" font-weight="bold">Modeller</text>
+    <text x="48" y="165" fill="#4a5d6e">Dil modelleri, embedding modelleri, çıkarım altyapısı</text>
+    <rect x="30" y="188" width="460" height="56" rx="8" fill="#fdf3e6" stroke="#d39a4a"/>
+    <text x="48" y="212" font-weight="bold">Ajanlar ve iş akışları</text>
+    <text x="48" y="231" fill="#4a5d6e">Ajanların ne yaptığı ve hangi guardrail'lerle çalıştığı</text>
+    <rect x="30" y="254" width="460" height="70" rx="8" fill="#fdf3e6" stroke="#d39a4a" stroke-width="2"/>
+    <text x="48" y="278" font-weight="bold">Bağlam katmanı (mücevherler)</text>
+    <text x="48" y="297" fill="#4a5d6e">Ontoloji, anlamsal katman, iş kuralları, karar geçmişi,</text>
+    <text x="48" y="314" fill="#4a5d6e">kodlanmış uzman bilgisi; açık standartlarda</text>
+    <rect x="30" y="334" width="460" height="56" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-dasharray="5 4"/>
+    <text x="48" y="358" font-weight="bold">Veri kaynakları</text>
+    <text x="48" y="377" fill="#4a5d6e">ERP, CRM, MES, dosyalar: veri yerinde kalır</text>
+  </g>
+  <path d="M510 60 h12 v114 h-12" fill="none" stroke="#8796a3" stroke-width="2"/>
+  <text x="534" y="112" font-size="13" font-weight="bold" fill="#4a5d6e">Kirala ya da değiştir</text>
+  <text x="534" y="131" font-size="13" fill="#203040">Teknoloji değiştikçe</text>
+  <text x="534" y="149" font-size="13" fill="#203040">değiştirilebilir olmalı.</text>
+  <path d="M510 192 h12 v128 h-12" fill="none" stroke="#d39a4a" stroke-width="2"/>
+  <text x="534" y="246" font-size="13" font-weight="bold" fill="#a86a1f">Sahiplen</text>
+  <text x="534" y="265" font-size="13" fill="#203040">Kurumu farklı kılan ve</text>
+  <text x="534" y="283" font-size="13" fill="#203040">zamanla değeri artan kısım.</text>
+  <text x="30" y="414" font-size="12" fill="#5d6f7f">Model değiştiğinde bağlam yerinde kalmalı; üst katmanlar değişse de kurumun bilgisi kurumda kalmalı.</text>
+</svg>
