@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Mücevherler Sizde Kalsın: Modeli Kiralayın, Bağlamı Sahiplenin"
-subtitle: "McKinsey'in \"AI işletim sistemi\" önerisi üzerine: Yapay zekâ çağında kurumların asıl rekabet avantajı neden modeller değil, kendi bağlamları?"
+subtitle: "Yapay zekâ çağında kurumların asıl rekabet avantajı neden modeller değil, kendi bağlamları?"
 date: 2026-12-07
 author: "Ali Özgür"
 excerpt_separator: "{::comment}end-of-excerpt{:/comment}"
