@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" width="860" height="340" font-family="Helvetica, Arial, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#657888"/></marker></defs>
+  <rect width="860" height="340" fill="#ffffff"/>
+  <text x="430" y="32" text-anchor="middle" font-size="17" font-weight="bold" fill="#203040">Daha fazla yazılım mı, daha fazla değer mi?</text>
+  <rect x="40" y="60" width="330" height="240" rx="10" fill="#f2f5f7" stroke="#8796a3"/>
+  <text x="205" y="88" text-anchor="middle" font-size="14" font-weight="bold" fill="#203040">Fabrikanın operasyonel metrikleri</text>
+  <g font-size="12.5" fill="#203040">
+    <text x="64" y="122">• Üretilen satır kod</text>
+    <text x="64" y="148">• Tamamlanan pull request sayısı</text>
+    <text x="64" y="174">• Eş zamanlı çalışan ajan sayısı</text>
+    <text x="64" y="200">• Tüketilen token</text>
+    <text x="64" y="226">• Geliştirme süresi ve maliyeti</text>
+    <text x="64" y="252">• Üretimde benzeri: kapasite kullanımı, OEE</text>
+  </g>
+  <text x="205" y="286" text-anchor="middle" font-size="11.5" fill="#657888">Ne kadar yazılım ürettiğimizi gösterir</text>
+  <line x1="380" y1="180" x2="478" y2="180" stroke="#657888" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+  <text x="429" y="170" text-anchor="middle" font-size="22" fill="#c07a2c">?</text>
+  <rect x="490" y="60" width="330" height="240" rx="10" fill="#203040"/>
+  <text x="655" y="88" text-anchor="middle" font-size="14" font-weight="bold" fill="#ffffff">Müşteri tarafındaki sonuçlar</text>
+  <g font-size="12.5" fill="#ffffff">
+    <text x="512" y="120" font-weight="bold">MES</text>
+    <text x="512" y="142">• Plansız duruş süreleri</text>
+    <text x="512" y="162">• Üretim kayıpları</text>
+    <text x="512" y="182">• Üretim planına uyum oranı</text>
+    <text x="512" y="212" font-weight="bold">CRM</text>
+    <text x="512" y="234">• Fırsat dönüşüm oranları</text>
+    <text x="512" y="254">• Müşteri kayıpları, ekip yükü</text>
+  </g>
+  <text x="655" y="286" text-anchor="middle" font-size="11.5" fill="#dfe6ec">Ne kadar değer ürettiğimizi gösterir</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="860" height="300" font-family="Helvetica, Arial, sans-serif">
+  <rect width="860" height="300" fill="#ffffff"/>
+  <text x="430" y="34" text-anchor="middle" font-size="17" font-weight="bold" fill="#203040">Yazılım üretimini endüstrileştirme arayışı</text>
+  <line x1="50" y1="150" x2="810" y2="150" stroke="#8796a3" stroke-width="3"/>
+  <polygon points="810,143 826,150 810,157" fill="#8796a3"/>
+  <g font-size="12" fill="#203040" text-anchor="middle">
+    <circle cx="110" cy="150" r="8" fill="#f2f5f7" stroke="#657888" stroke-width="2"/>
+    <text x="110" y="122" font-weight="bold" font-size="14">1969</text>
+    <text x="110" y="182">Hitachi</text>
+    <text x="110" y="198">Software Works</text>
+
+    <circle cx="270" cy="150" r="8" fill="#f2f5f7" stroke="#657888" stroke-width="2"/>
+    <text x="270" y="122" font-weight="bold" font-size="14">1991</text>
+    <text x="270" y="182">Cusumano,</text>
+    <text x="270" y="198">Japan's Software Factories</text>
+
+    <rect x="370" y="105" width="210" height="28" rx="6" fill="#f2f5f7" stroke="#8796a3"/>
+    <text x="475" y="124" font-weight="bold" font-size="13">1990'lar – 2020'ler</text>
+    <circle cx="475" cy="150" r="8" fill="#f2f5f7" stroke="#657888" stroke-width="2"/>
+    <text x="475" y="182">Framework'ler, kod üretimi,</text>
+    <text x="475" y="198">ürün aileleri, CI/CD,</text>
+    <text x="475" y="214">internal developer platform'lar</text>
+
+    <circle cx="700" cy="150" r="10" fill="#203040"/>
+    <text x="700" y="122" font-weight="bold" font-size="14">2026</text>
+    <text x="700" y="182" font-weight="bold">AI ajanlarıyla</text>
+    <text x="700" y="198" font-weight="bold">karanlık yazılım fabrikaları</text>
+    <text x="700" y="218" fill="#657888" font-size="11">Shapiro · StrongDM · OpenAI</text>
+  </g>
+  <rect x="110" y="250" width="590" height="30" rx="6" fill="#f2f5f7"/>
+  <text x="405" y="270" text-anchor="middle" font-size="12.5" fill="#203040">Değişen hedef değil, otomatikleştirilen faaliyetlerin kapsamı: <tspan font-weight="bold">desteklemekten gerçekleştirmeye</tspan></text>
+</svg>
