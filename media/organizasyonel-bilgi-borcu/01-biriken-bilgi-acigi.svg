@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="420" fill="#ffffff"/>
+  <text x="30" y="34" font-size="17" font-weight="bold" fill="#203040">Geliştirilen ve özümsenen fonksiyonlar arasındaki açık birikiyor</text>
+  <text x="30" y="56" font-size="12" fill="#4a5d6e">Temsili senaryo: ayda 40 fonksiyon geliştiriliyor, 10'u özümseniyor (kümülatif)</text>
+  <g stroke="#e3e8ed" stroke-width="1">
+    <line x1="100" y1="80" x2="700" y2="80"/><line x1="100" y1="132" x2="700" y2="132"/>
+    <line x1="100" y1="184" x2="700" y2="184"/><line x1="100" y1="236" x2="700" y2="236"/>
+    <line x1="100" y1="288" x2="700" y2="288"/>
+  </g>
+  <line x1="100" y1="340" x2="700" y2="340" stroke="#8796a3"/>
+  <g font-size="11" fill="#4a5d6e" text-anchor="end">
+    <text x="90" y="344">0</text><text x="90" y="292">50</text><text x="90" y="240">100</text>
+    <text x="90" y="188">150</text><text x="90" y="136">200</text><text x="90" y="84">250</text>
+  </g>
+  <g font-size="11" fill="#4a5d6e" text-anchor="middle">
+    <text x="100" y="360">1. ay</text><text x="220" y="360">2. ay</text><text x="340" y="360">3. ay</text>
+    <text x="460" y="360">4. ay</text><text x="580" y="360">5. ay</text><text x="700" y="360">6. ay</text>
+  </g>
+  <polygon points="100,298.4 220,256.8 340,215.2 460,173.6 580,132 700,90.4 700,277.6 580,288 460,298.4 340,308.8 220,319.2 100,329.6" fill="#f6ede3"/>
+  <text x="520" y="232" text-anchor="middle" font-size="13" fill="#7a4a17" font-weight="bold">Biriken bilgi açığı</text>
+  <polyline points="100,298.4 220,256.8 340,215.2 460,173.6 580,132 700,90.4" fill="none" stroke="#3a6ea5" stroke-width="2"/>
+  <polyline points="100,329.6 220,319.2 340,308.8 460,298.4 580,288 700,277.6" fill="none" stroke="#c97a2b" stroke-width="2"/>
+  <g stroke="#ffffff" stroke-width="2">
+    <circle cx="100" cy="298.4" r="4.5" fill="#3a6ea5"/><circle cx="220" cy="256.8" r="4.5" fill="#3a6ea5"/><circle cx="340" cy="215.2" r="4.5" fill="#3a6ea5"/>
+    <circle cx="460" cy="173.6" r="4.5" fill="#3a6ea5"/><circle cx="580" cy="132" r="4.5" fill="#3a6ea5"/><circle cx="700" cy="90.4" r="4.5" fill="#3a6ea5"/>
+    <circle cx="100" cy="329.6" r="4.5" fill="#c97a2b"/><circle cx="220" cy="319.2" r="4.5" fill="#c97a2b"/><circle cx="340" cy="308.8" r="4.5" fill="#c97a2b"/>
+    <circle cx="460" cy="298.4" r="4.5" fill="#c97a2b"/><circle cx="580" cy="288" r="4.5" fill="#c97a2b"/><circle cx="700" cy="277.6" r="4.5" fill="#c97a2b"/>
+  </g>
+  <g font-size="12" fill="#203040">
+    <text x="712" y="86" font-weight="bold">240</text><text x="712" y="101" font-size="11" fill="#4a5d6e">geliştirilen</text>
+    <text x="712" y="282" font-weight="bold">60</text><text x="712" y="297" font-size="11" fill="#4a5d6e">özümsenen</text>
+  </g>
+  <line x1="740" y1="108" x2="740" y2="268" stroke="#7a4a17" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="748" y="192" font-size="12" font-weight="bold" fill="#7a4a17">180</text>
+  <text x="30" y="396" font-size="11.5" fill="#4a5d6e">Ölçüm yöntemi değil; iki kapasite arasındaki farkın zamanla nasıl biriktiğini gösteren bir örnek.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="Helvetica, Arial, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#657888"/></marker></defs>
+  <rect width="800" height="400" fill="#ffffff"/>
+  <text x="30" y="34" font-size="17" font-weight="bold" fill="#203040">Teknik olarak tamam, organizasyonel olarak hazır</text>
+  <rect x="30" y="60" width="300" height="250" rx="10" fill="#f2f5f7" stroke="#8796a3"/>
+  <text x="180" y="88" text-anchor="middle" font-size="14" font-weight="bold" fill="#203040">Definition of Done</text>
+  <g font-size="12.5" fill="#203040">
+    <text x="52" y="122">• Kod geliştirildi</text>
+    <text x="52" y="148">• Testler başarılı</text>
+    <text x="52" y="174">• Mimari standartlara uygun</text>
+    <text x="52" y="200">• Güvenlik kontrolleri yapıldı</text>
+    <text x="52" y="226">• Teknik dokümantasyon hazır</text>
+  </g>
+  <rect x="52" y="256" width="256" height="34" rx="6" fill="#203040"/>
+  <text x="180" y="278" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#ffffff">Dağıtım (deploy), flag kapalı</text>
+  <line x1="340" y1="273" x2="408" y2="273" stroke="#657888" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="420" y="60" width="350" height="250" rx="10" fill="#fdf3e6" stroke="#d39a4a" stroke-width="1.5"/>
+  <text x="595" y="88" text-anchor="middle" font-size="14" font-weight="bold" fill="#203040">Organizational Definition of Done</text>
+  <g font-size="12.5" fill="#203040">
+    <text x="442" y="122">• Pazarlama/satış: problem, segment, sınırlamalar</text>
+    <text x="442" y="148">• Saha: konfigürasyon ve entegrasyon gereksinimi</text>
+    <text x="442" y="174">• Destek: bilinen sorunlar, teşhis, çözüm yolları</text>
+    <text x="442" y="200">• Ürün: değer varsayımları ve doğrulama</text>
+    <text x="442" y="226">• Mevcut müşterilere etkiler</text>
+  </g>
+  <rect x="442" y="256" width="306" height="34" rx="6" fill="#c07a2c"/>
+  <text x="595" y="278" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#ffffff">Yayımlama (release), müşteriye açılır</text>
+  <text x="400" y="342" text-anchor="middle" font-size="12.5" fill="#203040">Feature flag, kontrollü müşteri grupları ve aşamalı yayımlama, ikisini birbirinden ayırır.</text>
+  <text x="400" y="366" text-anchor="middle" font-size="12" fill="#4a5d6e">Kapsam değişikliğin niteliğine göre belirlenir; her değişiklik için organizasyon çapında bir onay mekanizması değildir.</text>
+</svg>
