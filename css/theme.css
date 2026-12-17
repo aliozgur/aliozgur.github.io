@@ -149,6 +149,14 @@
 [data-theme="dark"] table th,
 [data-theme="dark"] table td { border-color: var(--border) !important; }
 [data-theme="dark"] .table-striped > tbody > tr:nth-of-type(odd) { background-color: var(--surface); }
+/* Bootstrap's .table-hover (added to every post table by clean-blog.js)
+   paints the hovered row #f5f5f5, which hides the light dark-mode text. */
+[data-theme="dark"] .table-hover > tbody > tr:hover,
+[data-theme="dark"] .table-hover > tbody > tr:hover > td,
+[data-theme="dark"] .table-hover > tbody > tr:hover > th {
+    background-color: var(--surface-2);
+    color: var(--text-strong);
+}
 
 /* ---------- Navbar ---------- */
 
