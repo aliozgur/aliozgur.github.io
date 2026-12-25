@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#4a5d6e"/></marker></defs>
+<rect width="800" height="320" fill="#ffffff"/>
+<text x="30" y="34" font-size="17" fill="#203040" text-anchor="start" font-weight="bold">İnsan kontrolü iki koşula birden bağlı</text>
+<text x="305" y="72" font-size="13" fill="#4a5d6e" text-anchor="middle" font-weight="bold">Onay mekanizması zayıf</text>
+<text x="615" y="72" font-size="13" fill="#4a5d6e" text-anchor="middle" font-weight="bold">Onay mekanizması güçlü</text>
+<text x="85" y="132" font-size="12.5" fill="#4a5d6e" text-anchor="middle" font-weight="bold">İnsan muhakemesi</text>
+<text x="85" y="149" font-size="12.5" fill="#4a5d6e" text-anchor="middle" font-weight="bold">güçlü</text>
+<text x="85" y="242" font-size="12.5" fill="#4a5d6e" text-anchor="middle" font-weight="bold">İnsan muhakemesi</text>
+<text x="85" y="259" font-size="12.5" fill="#4a5d6e" text-anchor="middle" font-weight="bold">zayıf</text>
+<rect x="160" y="88" width="290" height="98" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="305.0" y="124.0" font-size="14" fill="#203040" text-anchor="middle" font-weight="bold">Yetkin ama etkisiz insan</text>
+<text x="305.0" y="143.0" font-size="12" fill="#4a5d6e" text-anchor="middle">Sorunu görür, müdahale edecek</text>
+<text x="305.0" y="161.0" font-size="12" fill="#4a5d6e" text-anchor="middle">noktası yoktur</text>
+<rect x="470" y="88" width="290" height="98" rx="8" fill="#203040" stroke="#203040" stroke-width="1.4"/>
+<text x="615.0" y="124.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Gerçek insan kontrolü</text>
+<text x="615.0" y="143.0" font-size="12" fill="#dfe6ec" text-anchor="middle">Neyi onayladığını anlar,</text>
+<text x="615.0" y="161.0" font-size="12" fill="#dfe6ec" text-anchor="middle">gerektiğinde itiraz eder</text>
+<rect x="160" y="198" width="290" height="98" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="305.0" y="234.0" font-size="14" fill="#203040" text-anchor="middle" font-weight="bold">Kontrolsüz otonomi</text>
+<text x="305.0" y="253.0" font-size="12" fill="#4a5d6e" text-anchor="middle">Ne onay noktası ne de</text>
+<text x="305.0" y="271.0" font-size="12" fill="#4a5d6e" text-anchor="middle">değerlendirecek yetkinlik var</text>
+<rect x="470" y="198" width="290" height="98" rx="8" fill="#fdf3e6" stroke="#d39a4a" stroke-width="1.4"/>
+<text x="615.0" y="234.0" font-size="14" fill="#203040" text-anchor="middle" font-weight="bold">Döngüde insan var, kontrol yok</text>
+<text x="615.0" y="253.0" font-size="12" fill="#4a5d6e" text-anchor="middle">Onay kayıtlı ve doğrulanabilir,</text>
+<text x="615.0" y="271.0" font-size="12" fill="#4a5d6e" text-anchor="middle">ancak önerileni kabul etmekten ibaret</text>
+</svg>

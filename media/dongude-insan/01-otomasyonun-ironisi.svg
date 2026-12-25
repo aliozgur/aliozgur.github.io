@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 336" width="800" height="336" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#4a5d6e"/></marker></defs>
+<rect width="800" height="336" fill="#ffffff"/>
+<text x="30" y="34" font-size="17" fill="#203040" text-anchor="start" font-weight="bold">Otomasyonun ironisi</text>
+<rect x="30" y="60" width="220" height="84" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="140.0" y="98.0" font-size="14" fill="#203040" text-anchor="middle" font-weight="bold">Otomasyon başarılı</text>
+<text x="140.0" y="117.0" font-size="12" fill="#4a5d6e" text-anchor="middle">Süreç müdahalesiz işliyor</text>
+<rect x="290" y="60" width="220" height="84" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="400.0" y="98.0" font-size="14" fill="#203040" text-anchor="middle" font-weight="bold">Müdahale azalıyor</text>
+<text x="400.0" y="117.0" font-size="12" fill="#4a5d6e" text-anchor="middle">Operatör izleyen konumunda</text>
+<rect x="550" y="60" width="220" height="84" rx="8" fill="#fdf3e6" stroke="#d39a4a" stroke-width="1.4"/>
+<text x="660.0" y="98.0" font-size="14" fill="#203040" text-anchor="middle" font-weight="bold">Yetkinlik kullanılmıyor</text>
+<text x="660.0" y="117.0" font-size="12" fill="#4a5d6e" text-anchor="middle">Beceri ve farkındalık zayıflayabilir</text>
+<line x1="250" y1="102" x2="288" y2="102" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)" />
+<line x1="510" y1="102" x2="548" y2="102" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)" />
+<line x1="660" y1="144" x2="660" y2="198" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)" />
+<rect x="550" y="200" width="220" height="84" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="660.0" y="238.0" font-size="14" fill="#203040" text-anchor="middle" font-weight="bold">Olağan dışı durum</text>
+<text x="660.0" y="257.0" font-size="12" fill="#4a5d6e" text-anchor="middle">Otomasyon problemi çözemiyor</text>
+<rect x="30" y="200" width="480" height="84" rx="8" fill="#203040" stroke="#203040" stroke-width="1.4"/>
+<text x="270.0" y="238.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Operatörden süreci devralması bekleniyor</text>
+<text x="270.0" y="257.0" font-size="12" fill="#dfe6ec" text-anchor="middle">En az kullandığı yetkinliklere en çok ihtiyaç duyduğu an</text>
+<line x1="550" y1="242" x2="512" y2="242" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)" />
+<text x="400" y="318" font-size="11.5" fill="#4a5d6e" text-anchor="middle">Bainbridge (1983) makalesindeki tartışmadan uyarlanmıştır</text>
+</svg>
