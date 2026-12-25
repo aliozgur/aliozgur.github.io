@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="800" height="330" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#4a5d6e"/></marker></defs>
+<rect width="800" height="330" fill="#ffffff"/>
+<text x="30" y="34" font-size="17" fill="#203040" text-anchor="start" font-weight="bold">Ajan için biten iş, bizim için bitmemiş olabilir</text>
+<text x="30" y="109" font-size="13" fill="#203040" text-anchor="start" font-weight="bold">Ajan</text>
+<text x="30" y="229" font-size="13" fill="#203040" text-anchor="start" font-weight="bold">İnsan</text>
+<rect x="100" y="68" width="190" height="76" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="195.0" y="102.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Çalışıyor</text>
+<text x="195.0" y="121.0" font-size="12" fill="#4a5d6e" text-anchor="middle">İşi gerçekleştiriyor</text>
+<rect x="335" y="68" width="190" height="76" rx="8" fill="#203040" stroke="#203040" stroke-width="1.4"/>
+<text x="430.0" y="102.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="bold">Görevi tamamladı</text>
+<text x="430.0" y="121.0" font-size="12" fill="#dfe6ec" text-anchor="middle">Çıktı hazır</text>
+<line x1="290" y1="106" x2="333" y2="106" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="100" y="188" width="190" height="76" rx="8" fill="#fdf3e6" stroke="#d39a4a" stroke-width="1.4"/>
+<text x="195.0" y="222.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Merak ediyor</text>
+<text x="195.0" y="241.0" font-size="12" fill="#4a5d6e" text-anchor="middle">Kontrol ve müdahale imkânı</text>
+<rect x="335" y="188" width="190" height="76" rx="8" fill="#fdf3e6" stroke="#d39a4a" stroke-width="1.4"/>
+<text x="430.0" y="222.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Değerlendirme bekliyor</text>
+<text x="430.0" y="241.0" font-size="12" fill="#4a5d6e" text-anchor="middle">İncelenmedi, kabul edilmedi</text>
+<rect x="570" y="188" width="190" height="76" rx="8" fill="#203040" stroke="#203040" stroke-width="1.4"/>
+<text x="665.0" y="222.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="bold">İş tamamlandı</text>
+<text x="665.0" y="241.0" font-size="12" fill="#dfe6ec" text-anchor="middle">İncelendi ve kabul edildi</text>
+<line x1="290" y1="226" x2="333" y2="226" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)"/>
+<line x1="525" y1="226" x2="568" y2="226" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)"/>
+<line x1="430" y1="144" x2="430" y2="186" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)"/>
+<line x1="100" y1="288" x2="525" y2="288" stroke="#d39a4a" stroke-width="3"/>
+<text x="312" y="310" font-size="12.5" fill="#4a5d6e" text-anchor="middle">Zihinsel olarak açık kalan dönem</text>
+</svg>

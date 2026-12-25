@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 296" width="800" height="296" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#4a5d6e"/></marker></defs>
+<rect width="800" height="296" fill="#ffffff"/>
+<text x="30" y="34" font-size="17" fill="#203040" text-anchor="start" font-weight="bold">Tamamlanmamış işlerle ilgili üç farklı kavram</text>
+<rect x="30" y="60" width="234" height="96" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="147.0" y="95.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Zeigarnik etkisi</text>
+<text x="147.0" y="114.0" font-size="12" fill="#4a5d6e" text-anchor="middle">Yarım kalan işi</text>
+<text x="147.0" y="132.0" font-size="12" fill="#4a5d6e" text-anchor="middle">daha iyi hatırlamak</text>
+<line x1="147" y1="156" x2="147" y2="186" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="30" y="188" width="234" height="84" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="147.0" y="217.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Araştırmalar</text>
+<text x="147.0" y="236.0" font-size="12" fill="#4a5d6e" text-anchor="middle">Genel bir hafıza avantajı</text>
+<text x="147.0" y="254.0" font-size="12" fill="#4a5d6e" text-anchor="middle">tespit edilemiyor [5]</text>
+<rect x="283" y="60" width="234" height="96" rx="8" fill="#fdf3e6" stroke="#d39a4a" stroke-width="1.4"/>
+<text x="400.0" y="95.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Ovsiankina etkisi</text>
+<text x="400.0" y="114.0" font-size="12" fill="#4a5d6e" text-anchor="middle">Yarım kalan işe</text>
+<text x="400.0" y="132.0" font-size="12" fill="#4a5d6e" text-anchor="middle">geri dönmek</text>
+<line x1="400" y1="156" x2="400" y2="186" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="283" y="188" width="234" height="84" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="400.0" y="217.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Araştırmalar</text>
+<text x="400.0" y="236.0" font-size="12" fill="#4a5d6e" text-anchor="middle">Genel bir eğilim</text>
+<text x="400.0" y="254.0" font-size="12" fill="#4a5d6e" text-anchor="middle">olarak görülüyor [5]</text>
+<rect x="536" y="60" width="234" height="96" rx="8" fill="#fdf3e6" stroke="#d39a4a" stroke-width="1.4"/>
+<text x="653.0" y="95.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Mesai dışında işi düşünmek</text>
+<text x="653.0" y="114.0" font-size="12" fill="#4a5d6e" text-anchor="middle">İşten zihinsel olarak</text>
+<text x="653.0" y="132.0" font-size="12" fill="#4a5d6e" text-anchor="middle">uzaklaşamamak</text>
+<line x1="653" y1="156" x2="653" y2="186" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="536" y="188" width="234" height="84" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="653.0" y="217.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Araştırmalar</text>
+<text x="653.0" y="236.0" font-size="12" fill="#4a5d6e" text-anchor="middle">Tamamlanmamış işlerle</text>
+<text x="653.0" y="254.0" font-size="12" fill="#4a5d6e" text-anchor="middle">pozitif ilişkili [6]</text>
+</svg>
