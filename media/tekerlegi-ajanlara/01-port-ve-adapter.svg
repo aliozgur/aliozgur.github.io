@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#4a5d6e"/></marker></defs>
+<rect width="800" height="360" fill="#ffffff"/>
+<text x="30" y="34" font-size="17" fill="#203040" text-anchor="start" font-weight="bold">Sipariş örneğinde port ve adapter'lar</text>
+<text x="30" y="54" font-size="12" fill="#4a5d6e" text-anchor="start">Dış dünya değişse de sipariş kuralları aynı kalıyor</text>
+<text x="100" y="86" font-size="12" fill="#4a5d6e" text-anchor="middle">Siparişi iptal edenler</text>
+<text x="700" y="86" font-size="12" fill="#4a5d6e" text-anchor="middle">Ödeme sağlayıcıları</text>
+<rect x="30" y="100" width="140" height="54" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="100.0" y="132.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Web arayüzü</text>
+<rect x="200" y="100" width="84" height="54" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="242.0" y="132.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Adapter</text>
+<line x1="170" y1="127" x2="198" y2="127" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)"/>
+<line x1="284" y1="127" x2="322" y2="165" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="30" y="174" width="140" height="54" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="100.0" y="206.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Başka bir sistem</text>
+<rect x="200" y="174" width="84" height="54" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="242.0" y="206.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Adapter</text>
+<line x1="170" y1="201" x2="198" y2="201" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)"/>
+<line x1="284" y1="201" x2="322" y2="201" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="30" y="248" width="140" height="54" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="100.0" y="280.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Otomatik süreç</text>
+<rect x="200" y="248" width="84" height="54" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="242.0" y="280.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Adapter</text>
+<line x1="170" y1="275" x2="198" y2="275" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)"/>
+<line x1="284" y1="275" x2="322" y2="237" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="324" y="100" width="152" height="202" rx="8" fill="#fdf3e6" stroke="#d39a4a" stroke-width="1.4"/>
+<text x="400" y="186" font-size="15" fill="#203040" text-anchor="middle" font-weight="bold">Sipariş</text>
+<text x="400" y="206" font-size="15" fill="#203040" text-anchor="middle" font-weight="bold">iş kuralları</text>
+<rect x="324" y="150" width="12" height="102" rx="3" fill="#c97a2b"/>
+<rect x="464" y="150" width="12" height="102" rx="3" fill="#c97a2b"/>
+<rect x="516" y="120" width="84" height="54" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="558.0" y="152.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Adapter</text>
+<rect x="630" y="120" width="140" height="54" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="700.0" y="152.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Mevcut sağlayıcı</text>
+<line x1="476" y1="186" x2="514" y2="147" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)"/>
+<line x1="600" y1="147" x2="628" y2="147" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="516" y="228" width="84" height="54" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="558.0" y="260.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Adapter</text>
+<rect x="630" y="228" width="140" height="54" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="700.0" y="260.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Yeni sağlayıcı</text>
+<line x1="476" y1="216" x2="514" y2="255" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)"/>
+<line x1="600" y1="255" x2="628" y2="255" stroke="#4a5d6e" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="150" y="326" width="12" height="14" rx="3" fill="#c97a2b"/>
+<text x="170" y="338" font-size="12" fill="#4a5d6e" text-anchor="start">Port: iş kurallarının dışarıyla konuştuğu arayüz</text>
+<rect x="470" y="326" width="20" height="14" rx="3" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="498" y="338" font-size="12" fill="#4a5d6e" text-anchor="start">Kesikli: sonradan eklenen</text>
+</svg>

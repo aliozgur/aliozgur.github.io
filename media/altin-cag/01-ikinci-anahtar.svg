@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 376" width="800" height="376" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#4a5d6e"/></marker></defs>
+<rect width="800" height="376" fill="#ffffff"/>
+<text x="30" y="34" font-size="17" fill="#203040" text-anchor="start" font-weight="bold">İkinci anahtar kimde?</text>
+<text x="205" y="68" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Her şey tek sağlayıcıda</text>
+<text x="595" y="68" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">İkinci anahtar müşteride</text>
+<rect x="30" y="82" width="350" height="270" rx="8" fill="#ffffff" stroke="#8796a3" stroke-width="1.4"/>
+<text x="205" y="106" font-size="12" fill="#4a5d6e" text-anchor="middle">Sağlayıcı</text>
+<rect x="46" y="120" width="155" height="58" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="123.5" y="145.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Zekâ</text>
+<text x="123.5" y="164.0" font-size="12" fill="#4a5d6e" text-anchor="middle">model</text>
+<rect x="209" y="120" width="155" height="58" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="286.5" y="145.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Bulut</text>
+<text x="286.5" y="164.0" font-size="12" fill="#4a5d6e" text-anchor="middle">çalışma ortamı</text>
+<rect x="46" y="188" width="155" height="58" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="123.5" y="213.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Bağlam</text>
+<text x="123.5" y="232.0" font-size="12" fill="#4a5d6e" text-anchor="middle">kurumsal veri</text>
+<rect x="209" y="188" width="155" height="58" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="286.5" y="213.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Kimlik</text>
+<text x="286.5" y="232.0" font-size="12" fill="#4a5d6e" text-anchor="middle">ajanın kimliği</text>
+<rect x="46" y="262" width="318" height="70" rx="8" fill="#fdf3e6" stroke="#d39a4a" stroke-width="1.4"/>
+<text x="205.0" y="293.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Denetim</text>
+<text x="205.0" y="312.0" font-size="12" fill="#4a5d6e" text-anchor="middle">yetki, kayıt ve durdurma da aynı yerde</text>
+<rect x="420" y="82" width="350" height="132" rx="8" fill="#ffffff" stroke="#8796a3" stroke-width="1.4"/>
+<text x="595" y="106" font-size="12" fill="#4a5d6e" text-anchor="middle">Sağlayıcı</text>
+<rect x="436" y="120" width="318" height="34" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="595.0" y="142.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Zekâ, bulut, bağlam ve kimlik</text>
+<rect x="436" y="164" width="318" height="38" rx="8" fill="#f2f5f7" stroke="#8796a3" stroke-width="1.4"/>
+<text x="595.0" y="188.0" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Kontrol düzlemi: birinci anahtar</text>
+<rect x="420" y="232" width="350" height="120" rx="8" fill="#fdf3e6" stroke="#d39a4a" stroke-width="1.4"/>
+<text x="595" y="256" font-size="13.5" fill="#203040" text-anchor="middle" font-weight="bold">Müşteri: ikinci anahtar</text>
+<rect x="434" y="270" width="102" height="66" rx="8" fill="#ffffff" stroke="#d39a4a" stroke-width="1.4"/>
+<text x="485" y="299" font-size="13" fill="#203040" text-anchor="middle" font-weight="bold">Yetki</text>
+<text x="485" y="318" font-size="11.5" fill="#4a5d6e" text-anchor="middle">son karar</text>
+<rect x="544" y="270" width="102" height="66" rx="8" fill="#ffffff" stroke="#d39a4a" stroke-width="1.4"/>
+<text x="595" y="299" font-size="13" fill="#203040" text-anchor="middle" font-weight="bold">Kayıtlar</text>
+<text x="595" y="318" font-size="11.5" fill="#4a5d6e" text-anchor="middle">bağımsız kopya</text>
+<rect x="654" y="270" width="102" height="66" rx="8" fill="#ffffff" stroke="#d39a4a" stroke-width="1.4"/>
+<text x="705" y="299" font-size="13" fill="#203040" text-anchor="middle" font-weight="bold">Durdurma</text>
+<text x="705" y="318" font-size="11.5" fill="#4a5d6e" text-anchor="middle">ayrı mekanizma</text>
+</svg>

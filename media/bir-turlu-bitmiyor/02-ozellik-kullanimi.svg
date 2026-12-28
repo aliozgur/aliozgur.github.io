@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 256" width="800" height="256" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#4a5d6e"/></marker></defs>
+<rect width="800" height="256" fill="#ffffff"/>
+<text x="30" y="34" font-size="17" fill="#203040" text-anchor="start" font-weight="bold">Özelliklerin yüzde 80'i ya hiç kullanılmıyor ya da çok nadir kullanılıyor</text>
+<text x="30" y="54" font-size="12" fill="#4a5d6e" text-anchor="start">İzlenen özelliklerin kullanım sıklığına göre dağılımı. Kaynak: Pendo, 2019 [5]</text>
+<rect x="30" y="112" width="175.6" height="52" rx="4" fill="#d5dce2"/>
+<text x="117.8" y="144" font-size="15" fill="#203040" text-anchor="middle" font-weight="bold">%24</text>
+<text x="117.8" y="186" font-size="13" fill="#203040" text-anchor="middle" font-weight="bold">Hiç</text>
+<text x="117.8" y="204" font-size="12" fill="#4a5d6e" text-anchor="middle">kullanım yok</text>
+<rect x="207.6" y="112" width="412.4" height="52" rx="4" fill="#a9c4e0"/>
+<text x="413.8" y="144" font-size="15" fill="#203040" text-anchor="middle" font-weight="bold">%56</text>
+<text x="413.8" y="186" font-size="13" fill="#203040" text-anchor="middle" font-weight="bold">Çok nadir</text>
+<text x="413.8" y="204" font-size="12" fill="#4a5d6e" text-anchor="middle">kullanımın son %5'i</text>
+<rect x="622.0" y="112" width="57.2" height="52" rx="4" fill="#6d9ac6"/>
+<text x="650.6" y="144" font-size="15" fill="#203040" text-anchor="middle" font-weight="bold">%8</text>
+<text x="650.6" y="186" font-size="13" fill="#203040" text-anchor="middle" font-weight="bold">Orta</text>
+<text x="650.6" y="204" font-size="10.5" fill="#4a5d6e" text-anchor="middle">sonraki %15</text>
+<rect x="681.2" y="112" width="86.8" height="52" rx="4" fill="#2f5c8c"/>
+<text x="724.6" y="144" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">%12</text>
+<text x="724.6" y="186" font-size="13" fill="#203040" text-anchor="middle" font-weight="bold">Sık</text>
+<text x="724.6" y="204" font-size="10.5" fill="#4a5d6e" text-anchor="middle">kullanımın %80'i</text>
+<line x1="30" y1="98" x2="620" y2="98" stroke="#4a5d6e" stroke-width="1.2"/>
+<line x1="30" y1="98" x2="30" y2="106" stroke="#4a5d6e" stroke-width="1.2"/>
+<line x1="620" y1="98" x2="620" y2="106" stroke="#4a5d6e" stroke-width="1.2"/>
+<text x="325" y="90" font-size="12" fill="#203040" text-anchor="middle" font-weight="bold">Özelliklerin %80'i</text>
+<text x="30" y="236" font-size="12" fill="#4a5d6e" text-anchor="start">Üstteki yüzdeler özelliklerin payını, alttakiler toplam kullanımdaki payı gösteriyor.</text>
+</svg>
